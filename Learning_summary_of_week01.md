@@ -18,7 +18,7 @@
 
 学习总结及记录第二周：
 #本周学习：
-1. 跑通基于dubbo、zookeeper 的soa demo ：主要遇到的问题是端口的注册和provider的启动，第一个将防火墙关掉，或在防火墙中加入信任；第二个是在启动后加System.in.read();方法。
+1. 跑通基于dubbo、zookeeper 的soa demo ：主要遇到的问题是端口的注册和provider的启动，第一个将防火墙关掉，或在防火墙中加入信任；第二个是在启动后加System.in.read();方法。</br>
 2.安装git客户端，clone远程仓库到本地，将demo上传至git远程仓库，并考虑写一些新的设计到业务类型的，也就是从前端都后端在到数据库全套操作的案例；
 3.了解java8流（stream）的操作，时间会略长一些；
 4.了解spring boot敏捷开发；
